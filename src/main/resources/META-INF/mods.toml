@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="icemod"
+version="2.0.0"
+displayName="Ice Sword Mod"
+description='''
+An ice sword with a 3-slot frost charge, power strike, charged strike, Q sword wave, an ultimate, and Ice Wings.
+'''
+
+[[dependencies.icemod]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.icemod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

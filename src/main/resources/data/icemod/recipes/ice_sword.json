@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "minecraft:diamond_sword" },
+    { "item": "minecraft:blue_ice" },
+    { "item": "minecraft:blue_ice" },
+    { "item": "minecraft:blue_ice" },
+    { "item": "minecraft:blue_ice" }
+  ],
+  "result": { "item": "icemod:ice_sword" }
+}
